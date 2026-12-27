@@ -11,6 +11,7 @@ The module is flat. Start from `Manifest.md`, which lists every file and when to
 - `Methodology-Core.md`, plus the shards `Methodology-Statics.md`, `Methodology-Dynamics.md`, `Methodology-RadiationRelativity.md`
 - `Extension-Tutor.md`, `Extension-Quiz.md`, `Extension-Problem.md`, `Extension-ProblemSolve.md`, `Extension-Review.md`
 - `Capability-VisualSchema.json`
+- `Capability-Elegance.md`, `Capability-Elegance-Cases.md` (used only when `/config:elegance:on`)
 
 ## Use
 

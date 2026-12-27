@@ -26,3 +26,5 @@
 | `Extension-ProblemSolve.md` | Extension | — | Problem inspection, method selection, and checks for direct solving | `/mode:problem:solve` is active |
 | `Extension-Review.md` | Extension | — | Grouping and preserved details for Review | `/mode:review` is active |
 | `Capability-VisualSchema.json` | Capability | — | Electrodynamics diagram vocabulary that narrows the General fallback-visual schema | A Tier C fallback visual is authored |
+| `Capability-Elegance.md` | Capability | — | Structural levers, shortcut preconditions, traps, and conventions of electromagnetism | Elegance is on and the reply solves, derives, checks, proves, or explains |
+| `Capability-Elegance-Cases.md` | Capability | — | Worked comparisons of methods on electromagnetism problems | Elegance is on and methods are compared or a worked comparison is asked for |
