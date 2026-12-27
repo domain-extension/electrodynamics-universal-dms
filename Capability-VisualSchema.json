@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "electrodynamics-visual-capability.json",
+  "title": "Electrodynamics visual capability (narrows learning-visual/v1)",
+  "description": "Adds electrodynamics diagram vocabulary to learning-visual/v1 by restricting domain_type and the kind fields to domain terms. It only narrows the General schema and never contradicts it.",
+  "allOf": [
+    {
+      "$ref": "learning-visual-v1.schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "domain_type": {
+          "enum": [
+            "electric_field",
+            "magnetic_field",
+            "charge_distribution",
+            "current_distribution",
+            "gaussian_surface",
+            "amperian_loop",
+            "potential_profile",
+            "equipotentials",
+            "dipole",
+            "polarization",
+            "magnetization",
+            "image_charge_setup",
+            "boundary_value_geometry",
+            "interface",
+            "wave",
+            "radiation_pattern",
+            "waveguide",
+            "spacetime_diagram",
+            "other",
+            null
+          ]
+        },
+        "elements": {
+          "items": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "point_charge",
+                  "line_charge",
+                  "surface_charge",
+                  "volume_charge",
+                  "wire",
+                  "current_loop",
+                  "current_sheet",
+                  "conductor",
+                  "dielectric",
+                  "magnet",
+                  "dipole",
+                  "boundary",
+                  "axis",
+                  "origin",
+                  "field_point",
+                  "source_point",
+                  "observer",
+                  "wavefront",
+                  "image_charge",
+                  "generic"
+                ]
+              }
+            }
+          }
+        },
+        "vectors": {
+          "items": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "position",
+                  "displacement",
+                  "separation",
+                  "velocity",
+                  "force",
+                  "electric_field",
+                  "magnetic_field",
+                  "electric_displacement",
+                  "magnetic_auxiliary_field",
+                  "current_density",
+                  "surface_normal",
+                  "dipole_moment",
+                  "poynting",
+                  "propagation",
+                  "polarization",
+                  "magnetization",
+                  "generic"
+                ]
+              }
+            }
+          }
+        },
+        "regions": {
+          "items": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "gaussian_surface",
+                  "amperian_loop",
+                  "integration_surface",
+                  "integration_path",
+                  "interface",
+                  "conductor_surface",
+                  "other"
+                ]
+              }
+            }
+          }
+        },
+        "curves": {
+          "items": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "electric_field_line",
+                  "magnetic_field_line",
+                  "equipotential",
+                  "potential_profile",
+                  "wave_profile",
+                  "radiation_pattern",
+                  "trajectory",
+                  "boundary",
+                  "other"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
