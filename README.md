@@ -17,7 +17,7 @@ The module is flat. Start from `Manifest.md`, which lists every file and when to
 Add one row to the registry (`MODULES.md`) of the General Skill:
 
 ```
-| Electrodynamics | https://github.com/Benovax/electrodynamics-universal-dms |
+| Electrodynamics | https://github.com/domain-extension/electrodynamics-universal-dms |
 ```
 
 ## Quality statement
